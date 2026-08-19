@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>For Jeizel 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <div class="container">
+
+        <div class="card">
+
+            <!-- Floating Hearts -->
+            <div class="heart heart1">💗</div>
+            <div class="heart heart2">💕</div>
+            <div class="heart heart3">💖</div>
+            <div class="heart heart4">✨</div>
+
+
+            <!-- Badge -->
+            <div class="badge">
+                A LITTLE CONFESSION ✨
+            </div>
+
+
+            <!-- Title -->
+            <h1>
+                Hi, Jeizel! 💕
+            </h1>
+
+            <p class="subtitle">
+                There is something I've been wanting to tell you...
+            </p>
+
+
+            <!-- 3D CUBE -->
+            <div class="cube-container">
+
+                <div class="cube">
+
+                    <div class="cube-face front">
+                        JEIZEL
+                    </div>
+
+                    <div class="cube-face back">
+                        💗
+                    </div>
+
+                    <div class="cube-face right">
+                        LITMATCH
+                    </div>
+
+                    <div class="cube-face left">
+                        ✨
+                    </div>
+
+                    <div class="cube-face top">
+                        ♡
+                    </div>
+
+                    <div class="cube-face bottom">
+                        ♡
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONFESSION -->
+            <div class="letter">
+
+                <p>
+                    Dear Jeizel,
+                </p>
+
+                <p>
+                    We met online through
+                    <b>Litmatch</b>,
+                    and honestly, I never expected that a simple
+                    online meeting could become something this
+                    special to me.
+                </p>
+
+                <p>
+                    Little by little, I started looking forward
+                    to our conversations. Talking with you makes
+                    ordinary moments feel a little more exciting.
+                </p>
+
+                <p>
+                    Somehow, you became someone I genuinely
+                    want to know better.
+                </p>
+
+                <p class="highlight">
+                    So here's my little confession...
+                </p>
+
+                <p class="crush">
+                    I HAVE A CRUSH ON YOU. 💗
+                </p>
+
+                <p>
+                    I don't know where this will lead,
+                    and I don't want to pressure you.
+                </p>
+
+                <p>
+                    I just wanted to be honest about how I feel.
+                </p>
+
+                <p>
+                    Whatever your answer is, I'm still happy
+                    that our paths crossed on Litmatch. 🌷
+                </p>
+
+                <p class="signature">
+                    — Someone who smiles whenever your name appears ✨
+                </p>
+
+            </div>
+
+
+            <!-- GIRLFRIEND QUESTION -->
+
+            <div class="final-question">
+
+                <div class="question-heart">
+                    💗
+                </div>
+
+                <h2>
+                    So, Jeizel...
+                </h2>
+
+                <p class="question">
+                    Will you be my girlfriend? 🥹💕
+                </p>
+
+                <p class="question-subtitle">
+                    No pressure. I just wanted to ask the
+                    person who made my days a little brighter. ✨
+                </p>
+
+
+                <div class="answer-buttons">
+
+                    <button
+                        class="yes-button"
+                        onclick="sayYes()"
+                    >
+                        YES 💕
+                    </button>
+
+
+                    <button
+                        class="maybe-button"
+                        onclick="sayMaybe()"
+                    >
+                        MAYBE 🥹
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="answer"
+                    class="answer"
+                ></div>
+
+            </div>
+
+
+            <!-- SURPRISE BUTTON -->
+
+            <button
+                class="love-button"
+                onclick="openSurprise()"
+            >
+                💌 Tap for a little surprise
+            </button>
+
+
+            <p class="footer">
+                Made with courage, pixels,
+                and a little bit of kilig. 💗
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- SURPRISE MODAL -->
+
+    <div
+        class="modal"
+        id="modal"
+    >
+
+        <div class="modal-card">
+
+            <button
+                class="close-button"
+                onclick="closeSurprise()"
+            >
+                ×
+            </button>
+
+
+            <div
+                class="big-heart"
+                id="bigHeart"
+            >
+                💗
+            </div>
+
+
+            <h2>
+                One more thing...
+            </h2>
+
+
+            <p>
+                Jeizel, thank you for being someone worth
+                writing a whole little website for. 🥹💕
+            </p>
+
+
+            <p>
+                I'm really glad that we met on Litmatch.
+            </p>
+
+
+            <p>
+                Maybe our online meeting was just a coincidence...
+                but meeting you became one of my favorite
+                coincidences. ✨
+            </p>
+
+
+            <button
+                class="reply-button"
+                onclick="showReply()"
+            >
+                💞 Send a cute reply
+            </button>
+
+
+            <!-- Simple reply box -->
+
+            <div
+                id="replyForm"
+                class="reply-form"
+                style="display:none;"
+            >
+
+                <textarea
+                    id="replyMessage"
+                    placeholder="Write your reply here..."
+                ></textarea>
+
+                <button
+                    onclick="sendReply()"
+                >
+                    Send 💌
+                </button>
+
+            </div>
+
+
+            <div
+                id="sentMessage"
+                class="sent-message"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
